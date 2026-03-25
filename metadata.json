@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 99KIOSK",
+  "description": "Aplicativo para motoristas da 99 com dashboard, navegação e reconhecimento facial.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
